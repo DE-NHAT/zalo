@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="5;url=https://zalo.me/khuongviettel">
+<meta name="robots" content="noindex">
+<title>Chuyển sang Zalo tư vấn</title>
+<style>
+  :root{--do:#e30613;--chu:#222;--nen:#f6f6f7}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:var(--nen);font-family:"Segoe UI",Arial,sans-serif;color:var(--chu);padding:16px}
+  .the{width:100%;max-width:420px;background:#fff;border-radius:16px;padding:32px 24px;text-align:center;
+       box-shadow:0 8px 30px rgba(0,0,0,.08);border-top:5px solid var(--do)}
+  h1{font-size:20px;margin:0 0 6px}
+  p{margin:0 0 20px;color:#555;font-size:15px;line-height:1.5}
+  .vong{width:96px;height:96px;margin:0 auto 20px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+        font-size:40px;font-weight:800;color:var(--do);
+        background:conic-gradient(var(--do) var(--pt,0%),#f0d5d5 0)}
+  .vong span{width:80px;height:80px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+  a.nut{display:inline-block;background:#0068ff;color:#fff;text-decoration:none;font-weight:700;
+        padding:12px 22px;border-radius:999px;font-size:16px}
+  small{display:block;margin-top:18px;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+  <div class="the">
+    <div class="vong" id="vong"><span id="so">5</span></div>
+    <h1>Đang chuyển sang Zalo tư vấn</h1>
+    <p><b>Hoàng Nguyên Khương</b><br>Chuyên viên KHDN – Viettel HCM<br>ĐT/Zalo: 0974 874 650</p>
+    <a class="nut" href="https://zalo.me/khuongviettel">Mở Zalo ngay</a>
+    <small>Tự chuyển sau 5 giây. Nếu không tự chuyển, bấm nút ở trên.</small>
+  </div>
+<script>
+  var con = 5, vong = document.getElementById('vong'), so = document.getElementById('so');
+  var t = setInterval(function () {
+    con--; so.textContent = Math.max(con, 0);
+    vong.style.setProperty('--pt', ((5 - con) * 20) + '%');
+    if (con <= 0) { clearInterval(t); location.href = 'https://zalo.me/khuongviettel'; }
+  }, 1000);
+</script>
+</body>
+</html>
